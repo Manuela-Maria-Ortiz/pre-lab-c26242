@@ -1,6 +1,6 @@
+import { Nav } from "../Nav/Nav";
 import { Link } from "react-router-dom";
 import logo from "../../assets/react.svg";
-import { Nav } from "../Nav/Nav";
 import "./Header.css";
 
 export const Header = () => {
@@ -8,7 +8,7 @@ export const Header = () => {
     <header>
       <div className="logo-container">
         <Link to={"/"}>
-          <imag src={logo} alt="logo react" />
+          <img src={logo} alt="logo reactiva" />
           <span>Reactiva</span>
         </Link>
       </div>
