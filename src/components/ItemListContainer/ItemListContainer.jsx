@@ -1,16 +1,15 @@
 import { useEffect, useState } from "react";
 import { ItemList } from "../ItemList/ItemList";
-import { getByCategory, getProducts } from "../../services/productsService";
-import { useParams } from "react-router-dom";
+import { getProducts } from "../../services/productsService";
 
 export const ItemListContainer = () => {
-  const { category } = useParams();
   const [products, setProducts] = useState([]);
   const [errors, setErrors] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    getByCategory(category)
+    //Usamos la funcion del productsService.js
+    getProducts()
       .then((data) => setProducts(data))
       .catch((error) => setErrors(error.message))
       .finally(() => setLoading(false));
