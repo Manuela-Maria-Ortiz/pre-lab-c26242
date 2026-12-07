@@ -4,7 +4,7 @@
     "name": "Zuccardi Botánico Chardonnay",
     "description": "Vino blanco premium del Valle de Uco, fresco, elegante y de perfil mineral.",
     "price": 89500,
-    "image": "/images/public/img/footware/vino-chardonnay-zuccardi-botanico-750-ml (1).jpg",
+    "image": "/img/footware/vino-chardonnay-zuccardi-botanico-750-ml.jpg",
     "category": "Blanco"
   },
   {
@@ -12,7 +12,7 @@
     "name": "Chakana Sobrenatural Sauvignon Blanc",
     "description": "Vino blanco de Mendoza, elaborado con Sauvignon Blanc de maceración prolongada.",
     "price": 128400,
-    "image": "/images/chakana-sobrenatural.jpg",
+    "image": "/imag/footware/chakana-sobrenatural.jpg",
     "category": "Blanco"
   },
   {
@@ -20,7 +20,7 @@
     "name": "Zuccardi Finca Piedra Infinita",
     "description": "Malbec premium de Paraje Altamira, Valle de Uco, de gran estructura y mineralidad.",
     "price": 225000,
-    "image": "/images/piedra-infinita.jpg",
+    "image": "/imag/footware/piedra-infinita.jpg",
     "category": "Tinto"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Zuccardi Finca Canal Uco",
     "description": "Malbec premium de Paraje Altamira, elaborado con uvas seleccionadas y de gran elegancia.",
     "price": 205000,
-    "image": "/images/canal-uco.jpg",
+    "image": "/imag/footware/canal-uco.jpg",
     "category": "Tinto"
   },
   {
@@ -36,7 +36,7 @@
     "name": "Diamandes L'Argentin de Malartic Rosé",
     "description": "Vino rosado premium de Mendoza, delicado, fresco y elegante.",
     "price": 105600,
-    "image": "/images/diamandes-rose.jpg",
+    "image": "/imag/footware/diamandes-rose.jpg",
     "category": "Rosado"
   },
   {
@@ -44,7 +44,7 @@
     "name": "Rutini Colección Rosé",
     "description": "Vino rosado premium del Valle de Uco, fresco, aromático y elegante.",
     "price": 43350,
-    "image": "/images/rutini-rose.jpg",
+    "image": "/imag/footware/rutini-rose.jpg",
     "category": "Rosado"
   }
 ]
