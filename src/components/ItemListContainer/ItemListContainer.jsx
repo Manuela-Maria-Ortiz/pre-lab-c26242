@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { ItemList } from "../ItemList/ItemList";
 import { getProducts } from "../../services/productsService";
-import { useParams } from "react-router-dom";
 
 export const ItemListContainer = () => {
-  const { category } = useParams();
   const [products, setProducts] = useState([]);
   const [errors, setErrors] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -15,7 +13,7 @@ export const ItemListContainer = () => {
       .then((data) => setProducts(data))
       .catch((error) => setErrors(error.message))
       .finally(() => setLoading(false));
-  }, [category]);
+  }, []);
 
   if (loading) return <p>Cargando...</p>;
   if (errors) return <p>{errors}</p>;
