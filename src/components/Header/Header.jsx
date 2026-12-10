@@ -5,7 +5,7 @@ import "./Header.css";
 
 export const Header = () => {
   return (
-    <header>
+    <Header>
       <div className="logo-container">
         <Link to={"/"}>
           <img src={logo} alt="logo reactiva" />
@@ -13,6 +13,6 @@ export const Header = () => {
         </Link>
       </div>
       <Nav />
-    </header>
+    </Header>
   );
 };
